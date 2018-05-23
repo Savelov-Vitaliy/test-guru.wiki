@@ -1,3 +1,3 @@
 ER-diagram
 
-![](images/ER-diagram.jpg)
+![(images/ER-diagram.jpg)]
